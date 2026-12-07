@@ -1,0 +1,22 @@
+name = "emmanuel-smith-steel-global"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+run_worker_first = ["/api*", "/media/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "emmanuel-steel-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "emmanuel-steel-images"
+
+[vars]
+SITE_NAME = "Emmanuel Smith Steel Global Concept"
+MAX_IMAGE_BYTES = "8388608"

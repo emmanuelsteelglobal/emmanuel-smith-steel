@@ -1,0 +1,1634 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emmanuel Smith Steel Global Concept | Steel Supply &amp; Metal Haulage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <style>
+        :root {
+            --accent-color: #ea580c;
+            --accent-hover: #c2410c;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .accent-bg {
+            background-color: var(--accent-color);
+        }
+        .accent-bg:hover {
+            background-color: var(--accent-hover);
+        }
+        .accent-text {
+            color: var(--accent-color);
+        }
+        .accent-border {
+            border-color: var(--accent-color);
+        }
+        .editing-active .editable-text {
+            outline: 2px dashed var(--accent-color);
+            outline-offset: 4px;
+            border-radius: 6px;
+            cursor: text;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-orange-600 selection:text-white">
+
+    <!-- Top Quick Trust & Service Strip -->
+    <div class="bg-slate-950 text-slate-200 text-xs border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-4">
+                <span class="inline-flex items-center gap-1.5 font-medium text-emerald-400">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Stockyard &amp; Dispatch Active
+                </span>
+                <span class="hidden sm:inline text-slate-400">|</span>
+                <span class="hidden sm:inline text-slate-300">Nationwide Metal Supply &amp; Heavy Truck Logistics</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <button onclick="requestLiveYardVideo()" class="text-orange-400 hover:text-orange-300 font-semibold transition inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-video"></i> Request Live Yard Video
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Sticky Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-2xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+            <!-- Brand Logo & Name -->
+            <a href="#" onclick="switchView('home'); return false;" class="flex items-center gap-3 min-w-0">
+                <div id="brand-logo-container" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl accent-bg text-white flex items-center justify-center font-heading font-extrabold text-lg shadow-sm shrink-0 overflow-hidden">
+                    <img id="brand-logo-img" src="" alt="Logo" class="hidden w-full h-full object-cover" />
+                    <span id="brand-logo-initials">ES</span>
+                </div>
+                <div class="min-w-0">
+                    <div id="brand-title-text" class="editable-text font-heading font-extrabold text-sm sm:text-base lg:text-lg text-slate-950 tracking-tight truncate">
+                        Emmanuel Smith Steel Global Concept
+                    </div>
+                    <div class="text-[11px] font-medium text-slate-500 truncate">
+                        Structural Steel, Pipes, Plates &amp; Metal Haulage
+                    </div>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav id="main-nav-links" class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-700">
+                <a href="#catalog" onclick="switchView('home')" class="hover:text-orange-600 transition">Steel Materials</a>
+                <a href="#truck-hire" onclick="switchView('home')" class="hover:text-orange-600 transition">Truck Hire</a>
+                <button onclick="switchView('about')" class="hover:text-orange-600 transition">About &amp; Fleet</button>
+                <span id="custom-nav-links" class="flex items-center gap-5"></span>
+            </nav>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-2.5 shrink-0">
+                <a href="#catalog" onclick="switchView('home')" class="relative inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 text-xs sm:text-sm font-bold transition">
+                    <i class="fa-solid fa-clipboard-list accent-text"></i>
+                    <span class="hidden sm:inline">Order List</span>
+                    <span id="nav-cart-count" class="px-1.5 py-0.5 text-[11px] rounded-full accent-bg text-white font-extrabold">0</span>
+                </a>
+                <button onclick="openDirectWhatsApp()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-xs transition">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Chat Sales</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN HOME VIEW -->
+    <main id="view-home">
+        <!-- Executive Hero Section -->
+        <section class="relative bg-white border-b border-slate-200 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                    <!-- Left Editorial Copy -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-orange-50 border border-orange-200 text-orange-800 text-xs font-bold">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            Direct Stockyard Supply &amp; Heavy Metal Transportation
+                        </div>
+
+                        <h1 id="hero-headline" class="editable-text font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 leading-[1.12] tracking-tight">
+                            Complete Structural Steel Supply &amp; Dedicated Metal Haulage Trucks
+                        </h1>
+
+                        <p id="hero-subheadline" class="editable-text text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+                            Source all sizes of Angle Irons, IPE Beams, U-Channels, HR Sheets (0.4mm&ndash;60mm), Black &amp; Galvanized Pipes, TMT Rods, and Welding Consumables&mdash;or book heavy-duty flatbed trucks to move your metal goods safely nationwide.
+                        </p>
+
+                        <!-- Two Numbered Service Pathways -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+                            <a href="#catalog" class="group p-4 rounded-2xl border-2 border-slate-900 bg-slate-950 text-white hover:border-orange-600 transition flex items-start gap-3.5 shadow-sm">
+                                <span class="w-8 h-8 rounded-lg accent-bg text-white font-heading font-extrabold text-sm flex items-center justify-center shrink-0">01</span>
+                                <div>
+                                    <div class="font-heading font-bold text-sm sm:text-base group-hover:text-orange-400 transition">Buy Steel Materials &rarr;</div>
+                                    <div class="text-xs text-slate-300 mt-0.5">Select items &amp; confirm live rate on WhatsApp</div>
+                                </div>
+                            </a>
+                            <a href="#truck-hire" class="group p-4 rounded-2xl border-2 border-slate-200 bg-slate-50 hover:border-slate-900 text-slate-950 transition flex items-start gap-3.5">
+                                <span class="w-8 h-8 rounded-lg bg-slate-900 text-white font-heading font-extrabold text-sm flex items-center justify-center shrink-0">02</span>
+                                <div>
+                                    <div class="font-heading font-bold text-sm sm:text-base">Hire Metal Truck &rarr;</div>
+                                    <div class="text-xs text-slate-600 mt-0.5">Choose From &rarr; To route &amp; confirm dispatch</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Visual Trust Bento Collage -->
+                    <div class="lg:col-span-5 grid grid-cols-2 gap-3.5">
+                        <div class="col-span-2 relative h-48 sm:h-56 rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 shadow-sm">
+                            <img id="hero-img-main"
+                                 src="https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg?width=1000"
+                                 onerror="this.src='https://placehold.co/800x450/0f172a/f8fafc?text=Structural+Steel+%26+Pipes+Stockyard'"
+                                 alt="Structural Steel Beams and Pipes Stockyard"
+                                 class="w-full h-full object-cover opacity-90" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
+                            <div class="absolute bottom-3.5 left-4 right-4 flex items-center justify-between text-white">
+                                <div>
+                                    <div class="text-[11px] font-bold uppercase tracking-wider text-orange-400">Ready Stockyard Inventory</div>
+                                    <div class="font-heading font-bold text-sm">Angles, IPE, Channels, Sheets &amp; Pipes</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="relative h-36 sm:h-40 rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 shadow-sm">
+                            <img id="hero-img-plates"
+                                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Steel_Coils_-_Leeco_Steel_-_Antonio_Rosset.jpg?width=700"
+                                 onerror="this.src='https://placehold.co/500x350/1e293b/f8fafc?text=HR+Sheets+0.4mm-60mm'"
+                                 alt="Hot-Rolled Steel Sheets and Heavy Plates"
+                                 class="w-full h-full object-cover opacity-90" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-2.5 left-3 right-3 text-white">
+                                <div class="font-heading font-bold text-xs">HR Sheets (0.4&ndash;60mm)</div>
+                            </div>
+                        </div>
+
+                        <div class="relative h-36 sm:h-40 rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 shadow-sm">
+                            <img id="hero-img-trucks"
+                                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Flatbed_Truck_-_Kerry_Siam_Seaport,_Thailand.jpg?width=700"
+                                 onerror="this.src='https://placehold.co/500x350/1e293b/f8fafc?text=Heavy+Metal+Trucks'"
+                                 alt="Heavy Flatbed Trucks for Metal Haulage"
+                                 class="w-full h-full object-cover opacity-90" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-2.5 left-3 right-3 text-white">
+                                <div class="font-heading font-bold text-xs">10T&ndash;30T Metal Haulage</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIVISION 1: STEEL CATALOG + WHATSAPP DEAL BUILDER -->
+        <section id="catalog" class="py-12 sm:py-16 lg:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-wider accent-text">Division 01 &bull; Stockyard Supply</span>
+                    <h2 id="catalog-heading" class="editable-text font-heading text-2xl sm:text-3xl font-extrabold text-slate-950 mt-1">
+                        Angles, IPE, U-Channel, HR Sheets (0.4&ndash;60mm), Pipes &amp; Accessories
+                    </h2>
+                    <p class="text-sm text-slate-600 mt-1 max-w-2xl">
+                        Select all the steel materials and quantities you need below, then send your list directly to Sales on WhatsApp to confirm availability and today's live market rate.
+                    </p>
+                </div>
+
+                <!-- Real-Time Search Box -->
+                <div class="w-full md:w-80">
+                    <label for="catalog-search" class="sr-only">Search steel materials</label>
+                    <div class="relative">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                        <input id="catalog-search"
+                               type="text"
+                               oninput="handleCatalogSearch(this.value)"
+                               placeholder="Search angles, 50x50, IPE, HR 60mm, pipe..."
+                               class="w-full pl-9 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div id="category-tabs" class="flex items-center gap-2 overflow-x-auto pb-3 mb-6">
+                <button onclick="filterCategory('All')" data-cat="All" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-slate-950 text-white shrink-0 transition">All Materials</button>
+                <button onclick="filterCategory('Angles')" data-cat="Angles" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:border-slate-400 shrink-0 transition">Angle Irons (All Sizes)</button>
+                <button onclick="filterCategory('Beams & Channels')" data-cat="Beams & Channels" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:border-slate-400 shrink-0 transition">IPE &amp; U-Channels</button>
+                <button onclick="filterCategory('HR Sheets')" data-cat="HR Sheets" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:border-slate-400 shrink-0 transition">HR Sheets (0.4&ndash;60mm)</button>
+                <button onclick="filterCategory('Pipes & Links')" data-cat="Pipes & Links" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:border-slate-400 shrink-0 transition">Black &amp; Galv Pipes / Links</button>
+                <button onclick="filterCategory('Rods & Consumables')" data-cat="Rods & Consumables" class="cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:border-slate-400 shrink-0 transition">TMT, Q-Rod, Electrodes &amp; Nails</button>
+            </div>
+
+            <!-- Catalog Grid + Sticky WhatsApp Order Builder -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Product Grid -->
+                <div id="product-grid" class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5"></div>
+
+                <!-- Sticky WhatsApp Order List Card -->
+                <aside id="order-builder-panel" class="lg:col-span-4 lg:sticky lg:top-24 bg-white rounded-2xl border border-slate-200 shadow-lg p-5 sm:p-6 space-y-5">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-3.5">
+                        <div>
+                            <h3 class="font-heading font-extrabold text-lg text-slate-950">WhatsApp Order List</h3>
+                            <p class="text-xs text-slate-500">Pick all items &amp; confirm via WhatsApp</p>
+                        </div>
+                        <button onclick="clearCart()" class="text-xs font-semibold text-slate-400 hover:text-red-600 transition">Clear</button>
+                    </div>
+
+                    <!-- Selected Items List -->
+                    <div id="cart-items-container" class="space-y-2.5 max-h-60 overflow-y-auto pr-1">
+                        <div class="text-center py-8 px-4 rounded-xl bg-slate-50 border border-dashed border-slate-200">
+                            <i class="fa-solid fa-layer-group text-slate-300 text-2xl mb-2"></i>
+                            <p class="text-xs font-semibold text-slate-600">No steel materials added yet</p>
+                            <p class="text-[11px] text-slate-400 mt-0.5">Click "+ Add" on any item to build your list</p>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp Confirmation Summary -->
+                    <div class="bg-slate-950 text-white rounded-xl p-4 space-y-2">
+                        <div class="flex items-center justify-between text-xs">
+                            <span class="text-slate-400">Selected Items:</span>
+                            <span id="total-items-summary" class="font-bold text-orange-400">0 Materials (0 Total Qty)</span>
+                        </div>
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-800 text-xs">
+                            <span class="text-slate-300">Pricing &amp; Availability:</span>
+                            <span class="font-bold text-emerald-400"><i class="fa-brands fa-whatsapp mr-1"></i> Confirmed Live via Sales</span>
+                        </div>
+                        <div id="price-summary-row" class="hidden flex items-center justify-between pt-1">
+                            <span class="text-xs text-slate-300">Guide Estimate:</span>
+                            <span id="total-estimate" class="font-heading font-extrabold text-lg text-white">&#8358;0</span>
+                        </div>
+                    </div>
+
+                    <!-- Buyer Quick Details -->
+                    <div class="space-y-3">
+                        <div>
+                            <label for="quote-company" class="block text-xs font-bold text-slate-700 mb-1">Your Name / Company Name</label>
+                            <input id="quote-company" type="text" placeholder="e.g. Engr. Adeyemi / Apex Construction" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                        </div>
+                        <div>
+                            <label for="quote-location" class="block text-xs font-bold text-slate-700 mb-1">Delivery Site / Yard Pickup</label>
+                            <input id="quote-location" type="text" placeholder="e.g. Lekki Phase 1, Lagos or Yard Pickup" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                        </div>
+                        <label class="flex items-center gap-2 text-xs text-slate-600 cursor-pointer select-none">
+                            <input id="remember-buyer-check" type="checkbox" checked class="rounded border-slate-300 text-orange-600 focus:ring-orange-500" />
+                            <span>Remember my details on this device for faster re-orders</span>
+                        </label>
+                    </div>
+
+                    <!-- Primary WhatsApp Action -->
+                    <div class="space-y-2.5">
+                        <button onclick="sendSteelOrderToWhatsApp()" class="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-heading font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Confirm Order &amp; Rate on WhatsApp</span>
+                        </button>
+                        <button onclick="openDirectWhatsApp('Hello Emmanuel Smith Steel Global Concept, I need custom steel sizes not listed on the page. Please assist.')" class="w-full py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">
+                            Need custom sizes? Ask Sales directly on WhatsApp
+                        </button>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- DIVISION 2: METAL TRANSPORTATION & TRUCK HIRE (FROM -> TO) -->
+        <section id="truck-hire" class="bg-slate-950 text-white py-14 sm:py-20 border-t border-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-10">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-orange-400">Division 02 &bull; Commercial Metal Logistics</span>
+                    <h2 id="truck-heading" class="editable-text font-heading text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white mt-1.5">
+                        Heavy-Duty Truck Hire for Steel &amp; Metal Movement
+                    </h2>
+                    <p class="text-sm sm:text-base text-slate-300 mt-2">
+                        Need reliable trucks to move pipes, HR plates, angle irons, steel coils, or fabricated structures? Select your <strong class="text-white">Pickup ("From")</strong> and <strong class="text-white">Destination ("To")</strong> below to request dispatch confirmation on WhatsApp.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <!-- Truck Route Booking Form -->
+                    <form id="truck-booking-form" onsubmit="submitTruckBooking(event)" class="lg:col-span-7 bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-7 space-y-5 shadow-xl">
+                        <!-- Truck Capacity Selector -->
+                        <div>
+                            <label for="truck-size" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">1. Select Truck Capacity</label>
+                            <select id="truck-size" onchange="updateTruckEstimate()" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-orange-500">
+                                <option value="10T">10-Ton Flatbed Truck (Medium Steel Loads &amp; Pipes)</option>
+                                <option value="15T">15-Ton Heavy Flatbed Truck (Long Lengths &amp; Beams)</option>
+                                <option value="30T" selected>30-Ton Trailer / Flatbed (Heavy Plates, Coils &amp; Bulk Tonnage)</option>
+                            </select>
+                        </div>
+
+                        <!-- FROM -> TO Route Card -->
+                        <div class="p-4 sm:p-5 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-4">
+                            <div class="text-xs font-extrabold uppercase tracking-wider text-orange-400 flex items-center gap-2">
+                                <i class="fa-solid fa-route"></i> 2. Route Details (From &rarr; To)
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <!-- FROM -->
+                                <div class="space-y-2">
+                                    <label for="truck-origin-zone" class="block text-xs font-bold text-emerald-400">FROM (Loading / Pickup Zone)</label>
+                                    <select id="truck-origin-zone" onchange="updateTruckEstimate()" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500">
+                                        <option value="yard">Emmanuel Smith Stockyard</option>
+                                        <option value="apapa">Apapa / Tin Can Port Corridor</option>
+                                        <option value="agbara">Agbara / Badagry Industrial Zone</option>
+                                        <option value="sagamu">Sagamu / Ogijo / Ota Steel Mills</option>
+                                        <option value="lekki">Lekki Free Trade Zone / Ibeju</option>
+                                        <option value="other_origin">Other Pickup Location</option>
+                                    </select>
+                                    <input id="truck-origin-address" type="text" required placeholder="Exact loading warehouse / yard address" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                                </div>
+
+                                <!-- TO -->
+                                <div class="space-y-2">
+                                    <label for="truck-dest-zone" class="block text-xs font-bold text-orange-400">TO (Drop-Off / Destination Zone)</label>
+                                    <select id="truck-dest-zone" onchange="updateTruckEstimate()" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500">
+                                        <option value="lagos_mainland">Lagos Mainland (Ikeja, Oshodi, Mile 2, Ikorodu)</option>
+                                        <option value="lagos_island">Lagos Island (VI, Lekki, Ajah, Epe)</option>
+                                        <option value="ogun">Ogun State (Ota, Sagamu, Abeokuta, Mowe)</option>
+                                        <option value="southwest">South-West (Ibadan, Osogbo, Akure, Ondo)</option>
+                                        <option value="southsouth">South-South / East (Benin, Asaba, Onitsha, PH)</option>
+                                        <option value="north">North / Abuja Corridor</option>
+                                    </select>
+                                    <input id="truck-dest-address" type="text" required placeholder="Exact site / factory drop-off address" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cargo & Schedule -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label for="truck-cargo" class="block text-xs font-bold text-slate-300 mb-1.5">Metal Cargo Type</label>
+                                <input id="truck-cargo" type="text" required placeholder="e.g. Steel Pipes &amp; HR Plates" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                            </div>
+                            <div>
+                                <label for="truck-date" class="block text-xs font-bold text-slate-300 mb-1.5">Loading Date</label>
+                                <input id="truck-date" type="date" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                            </div>
+                            <div>
+                                <label for="truck-client" class="block text-xs font-bold text-slate-300 mb-1.5">Your Name / Company</label>
+                                <input id="truck-client" type="text" required placeholder="Company or Contact Name" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                            </div>
+                        </div>
+
+                        <!-- Rate Confirmation Banner -->
+                        <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <div class="text-xs text-slate-400">Charter Rate &amp; Truck Availability</div>
+                                <div id="truck-rate-display" class="font-heading font-extrabold text-base sm:text-lg text-emerald-400">
+                                    <i class="fa-brands fa-whatsapp mr-1.5"></i> Confirmed Live via Dispatch on WhatsApp
+                                </div>
+                            </div>
+                            <button type="submit" class="px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-heading font-bold text-sm shadow-md transition inline-flex items-center justify-center gap-2 shrink-0">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Book Truck on WhatsApp</span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Right Fleet & Safety Visual Card -->
+                    <div class="lg:col-span-5 space-y-5">
+                        <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 shadow-xl">
+                            <img id="truck-banner-img"
+                                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Flatbed_Truck_-_Kerry_Siam_Seaport,_Thailand.jpg?width=900"
+                                 onerror="this.src='https://placehold.co/800x450/0f172a/f8fafc?text=Heavy+Steel+Haulage+Fleet'"
+                                 alt="Steel Haulage Flatbed Fleet"
+                                 class="w-full h-52 object-cover" />
+                            <div class="p-6 space-y-4">
+                                <h3 class="font-heading font-extrabold text-lg text-white">Built Specifically for Metal Transport</h3>
+                                <ul class="space-y-3 text-xs sm:text-sm text-slate-300">
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-orange-400 mt-0.5"></i>
+                                        <span>Reinforced flatbed decks with heavy chains, stanchions &amp; tarpaulins for long pipes, HR sheets, and coils.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-orange-400 mt-0.5"></i>
+                                        <span>Experienced haulage drivers familiar with steel mills, ports, and active construction sites.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-orange-400 mt-0.5"></i>
+                                        <span>Available both for materials purchased from our yard and third-party metal haulage contracts.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ABOUT & FLEET VIEW -->
+    <section id="view-about" class="hidden py-14 sm:py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <button onclick="switchView('home')" class="inline-flex items-center gap-2 text-xs font-bold text-slate-600 hover:text-orange-600">
+            <i class="fa-solid fa-arrow-left"></i> Back to Steel Catalog &amp; Truck Hire
+        </button>
+        <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-6">
+            <span class="text-xs font-extrabold uppercase tracking-wider accent-text">Corporate Profile</span>
+            <h2 id="about-page-heading" class="font-heading text-2xl sm:text-4xl font-extrabold text-slate-950">About Emmanuel Smith Steel Global Concept</h2>
+            <p id="about-page-intro" class="text-slate-600 leading-relaxed text-sm sm:text-base whitespace-pre-line">
+                Emmanuel Smith Steel Global Concept is a trusted Nigerian supplier of structural steel materials and commercial metal haulage solutions. We serve civil engineering contractors, steel fabricators, welders, industrial factories, and building merchants with genuine gauge materials and reliable delivery trucks.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
+                <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-heading font-bold text-base text-slate-950 mb-2">Complete Steel Inventory</h3>
+                    <p id="about-page-steel-desc" class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        All sizes of Angle Irons (25x25x2.5 up to 150x150mm), IPE Beams, U-Channels, HR Sheets &amp; Plates (0.4mm up to 60mm), Black &amp; Galvanized Pipes &amp; Links, TMT Iron Rods, Q-Rods, Binding Wires, Welding Electrodes, and Nails.
+                    </p>
+                </div>
+                <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-heading font-bold text-base text-slate-950 mb-2">Dedicated Metal Haulage</h3>
+                    <p id="about-page-fleet-desc" class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Our 10-Ton, 15-Ton, and 30-Ton flatbed trucks move heavy steel loads from ports, steel mills, and stockyards directly to construction sites across Lagos and nationwide.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOM PAGE VIEW -->
+    <section id="view-custom-page" class="hidden py-14 sm:py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <button onclick="switchView('home')" class="inline-flex items-center gap-2 text-xs font-bold text-slate-600 hover:text-orange-600">
+            <i class="fa-solid fa-arrow-left"></i> Back to Home
+        </button>
+        <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm space-y-4">
+            <h2 id="custom-page-title" class="font-heading text-2xl sm:text-3xl font-extrabold text-slate-950"></h2>
+            <div id="custom-page-body" class="text-slate-600 leading-relaxed whitespace-pre-line text-sm sm:text-base"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="space-y-3">
+                <div id="footer-brand-title" class="font-heading font-extrabold text-white text-base">
+                    Emmanuel Smith Steel Global Concept
+                </div>
+                <p id="footer-brand-desc" class="text-xs leading-relaxed text-slate-400">
+                    Your direct partner for all sizes of structural steel, angles, IPE, U-channels, HR sheets (0.4mm&ndash;60mm), pipes, welding consumables, and heavy metal haulage trucks.
+                </p>
+            </div>
+            <div class="space-y-2 text-xs">
+                <div class="font-heading font-bold text-white uppercase tracking-wider text-xs mb-2">Stockyard &amp; Dispatch</div>
+                <p id="footer-address"><i class="fa-solid fa-location-dot text-orange-400 mr-2"></i> Lagos Industrial &amp; Steel Stockyard Corridor, Nigeria</p>
+                <p id="footer-hours"><i class="fa-solid fa-clock text-orange-400 mr-2"></i> Mon &ndash; Sat: 7:30 AM &ndash; 6:00 PM</p>
+                <p><button onclick="openDirectWhatsApp()" class="text-emerald-400 hover:underline font-semibold mt-1 inline-flex items-center gap-1.5"><i class="fa-brands fa-whatsapp"></i> Chat Directly with Sales on WhatsApp</button></p>
+            </div>
+            <div class="space-y-2 text-xs">
+                <div class="font-heading font-bold text-white uppercase tracking-wider text-xs mb-2">Quick Navigation</div>
+                <ul id="footer-custom-links" class="space-y-1.5">
+                    <li><a href="#catalog" onclick="switchView('home')" class="hover:text-white transition">Steel Materials Catalog</a></li>
+                    <li><a href="#truck-hire" onclick="switchView('home')" class="hover:text-white transition">Metal Truck Hire (From &rarr; To)</a></li>
+                    <li><button onclick="switchView('about')" class="hover:text-white transition">About &amp; Fleet</button></li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-slate-900 py-5 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex items-center justify-between text-[11px] text-slate-500">
+            <span id="footer-copyright">&copy; 2026 Emmanuel Smith Steel Global Concept. All rights reserved.</span>
+            <!-- Subtle Owner Admin Lock Icon (Hidden from regular buyers) -->
+            <button onclick="openAdminLoginModal()" title="Owner Access" aria-label="Owner Access" class="text-slate-700 hover:text-slate-400 transition p-1">
+                <i class="fa-solid fa-lock text-xs"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP CONCIERGE BUTTON -->
+    <button onclick="openDirectWhatsApp()"
+            class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-heading font-bold text-xs sm:text-sm shadow-xl transition">
+        <i class="fa-brands fa-whatsapp text-xl"></i>
+        <span>Chat Sales on WhatsApp</span>
+    </button>
+
+    <!-- PIN-PROTECTED ADMIN LOGIN MODAL -->
+    <div id="admin-login-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-sm w-full p-6 space-y-4 shadow-2xl border border-slate-200">
+            <div class="flex items-center justify-between">
+                <h3 class="font-heading font-extrabold text-lg text-slate-950">Owner Admin Studio</h3>
+                <button onclick="closeAdminLoginModal()" class="text-slate-400 hover:text-slate-700"><i class="fa-solid fa-xmark text-lg"></i></button>
+            </div>
+            <p class="text-xs text-slate-600">Enter your owner PIN to manage materials, images, theme and website content.</p>
+            <div>
+                <input id="admin-pin-input" type="password" maxlength="8" placeholder="Enter Admin PIN" onkeydown="if(event.key==='Enter') verifyAdminPin()" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-center font-heading font-extrabold text-lg tracking-widest focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                <p id="admin-pin-error" class="hidden text-xs text-red-600 font-semibold mt-1.5">Incorrect PIN. Please try again.</p>
+            </div>
+            <button onclick="verifyAdminPin()" class="w-full py-3 rounded-xl bg-slate-950 hover:bg-orange-600 text-white font-heading font-bold text-sm transition">Unlock Admin Studio</button>
+        </div>
+    </div>
+
+    <!-- OWNER ADMIN STUDIO DRAWER -->
+    <div id="admin-studio-drawer" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex justify-end">
+        <div class="bg-white w-full max-w-2xl h-full flex flex-col shadow-2xl overflow-hidden">
+            <!-- Drawer Header -->
+            <div class="px-6 py-4 bg-slate-950 text-white flex items-center justify-between gap-3">
+                <div>
+                    <div class="font-heading font-extrabold text-base">Owner Admin Studio</div>
+                    <div id="cloud-sync-status" class="text-[11px] text-emerald-400">Server storage &bull; Edit &amp; Publish Live</div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button onclick="saveAndPublishToCloud()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition">
+                        <i class="fa-solid fa-cloud-arrow-up mr-1"></i> Save &amp; Publish to All Buyers
+                    </button>
+                    <button onclick="closeAdminStudio()" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Admin Tabs -->
+            <div class="flex border-b border-slate-200 bg-slate-50 px-4 overflow-x-auto text-xs font-bold">
+                <button onclick="switchAdminTab('catalog')" data-atab="catalog" class="admin-tab px-4 py-3 border-b-2 border-orange-600 text-orange-600 shrink-0">1. Materials &amp; Pricing</button>
+                <button onclick="switchAdminTab('theme')" data-atab="theme" class="admin-tab px-4 py-3 border-b-2 border-transparent text-slate-600 shrink-0">2. Theme &amp; Logo</button>
+                <button onclick="switchAdminTab('images')" data-atab="images" class="admin-tab px-4 py-3 border-b-2 border-transparent text-slate-600 shrink-0">3. Images</button>
+                <button onclick="switchAdminTab('pages')" data-atab="pages" class="admin-tab px-4 py-3 border-b-2 border-transparent text-slate-600 shrink-0">4. Pages</button>
+                <button onclick="switchAdminTab('footer')" data-atab="footer" class="admin-tab px-4 py-3 border-b-2 border-transparent text-slate-600 shrink-0">5. Footer &amp; PIN</button>
+            </div>
+
+            <!-- Admin Body -->
+            <div class="flex-1 overflow-y-auto p-6 space-y-6 text-sm">
+                <!-- TAB 1: MATERIALS & WHATSAPP -->
+                <div id="admin-tab-catalog" class="admin-panel space-y-5">
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                        <div class="font-heading font-bold text-slate-950">Sales WhatsApp &amp; Rate Display Mode</div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Official WhatsApp Number</label>
+                                <input id="admin-whatsapp-input" type="text" value="2348124616162" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold" />
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Pricing Mode</label>
+                                <button id="admin-price-toggle-btn" onclick="togglePriceVisibility()" class="w-full px-3 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold">Mode: WhatsApp-Only Rates (Prices Hidden)</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                        <div class="font-heading font-bold text-slate-950">Add New Steel Material</div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <input id="new-item-name" type="text" placeholder="Material Name (e.g. Chequered Plate)" class="px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                            <select id="new-item-cat" class="px-3 py-2 rounded-xl border border-slate-300 text-xs">
+                                <option value="Angles">Angles</option>
+                                <option value="Beams & Channels">Beams &amp; Channels</option>
+                                <option value="HR Sheets">HR Sheets</option>
+                                <option value="Pipes & Links">Pipes &amp; Links</option>
+                                <option value="Rods & Consumables">Rods &amp; Consumables</option>
+                            </select>
+                        </div>
+                        <input id="new-item-spec" type="text" placeholder="Available sizes & specs..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                        <button onclick="adminAddProduct()" class="px-4 py-2 rounded-xl accent-bg text-white text-xs font-bold">+ Add Material</button>
+                    </div>
+
+                    <div class="space-y-2">
+                        <div class="font-heading font-bold text-slate-950">Current Steel Catalog Items</div>
+                        <div id="admin-product-list" class="space-y-2"></div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: THEME & LOGO -->
+                <div id="admin-tab-theme" class="admin-panel hidden space-y-5">
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                        <div class="font-heading font-bold text-slate-950">Business Name &amp; Logo</div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Company Title</label>
+                            <input id="admin-brand-name" type="text" oninput="updateBrandTitle(this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold" />
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Logo Image URL</label>
+                                <input type="text" placeholder="https://..." onchange="setCustomLogo(this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Or Upload Logo File</label>
+                                <input type="file" accept="image/*" onchange="handleLogoFileUpload(event)" class="text-xs" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                        <div class="font-heading font-bold text-slate-950">Accent Colour Theme</div>
+                        <div class="flex flex-wrap gap-2.5">
+                            <button onclick="applyThemeColor('#ea580c','#c2410c')" class="px-3.5 py-2 rounded-xl bg-orange-600 text-white text-xs font-bold">Industrial Orange</button>
+                            <button onclick="applyThemeColor('#2563eb','#1d4ed8')" class="px-3.5 py-2 rounded-xl bg-blue-600 text-white text-xs font-bold">Corporate Blue</button>
+                            <button onclick="applyThemeColor('#059669','#047857')" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold">Emerald Steel</button>
+                            <button onclick="applyThemeColor('#dc2626','#b91c1c')" class="px-3.5 py-2 rounded-xl bg-red-600 text-white text-xs font-bold">Crimson Iron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 3: IMAGES -->
+                <div id="admin-tab-images" class="admin-panel hidden space-y-5">
+                    <div class="p-4 rounded-2xl bg-orange-50 border border-orange-200 space-y-3">
+                        <div class="font-heading font-bold text-slate-950">One-Click Showcase Photo Importer (Upload Your 13-Item Mockup)</div>
+                        <p class="text-[11px] text-slate-700">Select your showcase mockup image (<code class="font-bold">edited-image.png</code> or your 4&times;3 grid) and it will automatically crop and assign every single steel photo (including Angle Irons, IPE, U-Channels, HR Sheets, Heavy Plates, Round Pipes, Square Pipes, TMT Rods, Q-Rods, Binding Wire, Electrodes, Nails, and Pipe Links/Elbows) to its matching card!</p>
+                        <input type="file" accept="image/*" onchange="importTwelveGridMockup(event)" class="text-xs font-semibold text-slate-800" />
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                        <div class="font-heading font-bold text-slate-950">Individual Material Photos (Paste URL or Upload Real Yard Photo)</div>
+                        <div id="admin-product-images-list" class="space-y-3"></div>
+                    </div>
+                </div>
+
+                <!-- TAB 4: PAGES -->
+                <div id="admin-tab-pages" class="admin-panel hidden space-y-5">
+                    <!-- Edit Built-in Home & About Pages -->
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                        <div class="font-heading font-bold text-slate-950">Edit Built-In Pages (Home &amp; About)</div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Select Built-In Page to Edit</label>
+                            <select id="edit-builtin-page-select" onchange="loadBuiltInPageForEdit(this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-white">
+                                <option value="home">Home Page (Hero &amp; Section Headings)</option>
+                                <option value="about">About &amp; Fleet Page</option>
+                            </select>
+                        </div>
+
+                        <!-- Home Page Fields -->
+                        <div id="builtin-home-fields" class="space-y-2.5">
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-600 mb-1">Home Main Headline</label>
+                                <input id="edit-home-headline" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-600 mb-1">Home Subheadline</label>
+                                <textarea id="edit-home-subheadline" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs"></textarea>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-600 mb-1">Catalog Section Heading</label>
+                                <input id="edit-catalog-heading" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-600 mb-1">Truck Hire Section Heading</label>
+                                <input id="edit-truck-heading" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                            </div>
+                            <button onclick="saveBuiltInPageEdits('home')" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-orange-600 text-white text-xs font-bold transition">Apply Home Page Changes</button>
+                        </div>
+
+                        <!-- About Page Fields -->
+                        <div id="builtin-about-fields" class="hidden space-y-2.5">
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-600 mb-1">About Page Heading</label>
+                                <input id="edit-about-heading" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-600 mb-1">Company Overview</label>
+                                <textarea id="edit-about-intro" rows="3" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs"></textarea>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-600 mb-1">Steel Inventory Summary</label>
+                                <textarea id="edit-about-steel" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs"></textarea>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-600 mb-1">Truck Fleet Summary</label>
+                                <textarea id="edit-about-fleet" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs"></textarea>
+                            </div>
+                            <button onclick="saveBuiltInPageEdits('about')" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-orange-600 text-white text-xs font-bold transition">Apply About Page Changes</button>
+                        </div>
+                    </div>
+
+                    <!-- Create or Edit Custom Pages -->
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <div id="custom-page-form-heading" class="font-heading font-bold text-slate-950">Create New Menu Page</div>
+                            <button id="cancel-edit-page-btn" onclick="cancelEditCustomPage()" class="hidden text-xs font-bold text-slate-500 hover:text-slate-900">Cancel Edit</button>
+                        </div>
+                        <input id="editing-page-index" type="hidden" value="-1" />
+                        <input id="new-page-title" type="text" placeholder="Page Title (e.g. Bulk Supply Terms)" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                        <textarea id="new-page-body" rows="4" placeholder="Write page content here..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs"></textarea>
+                        <button id="save-custom-page-btn" onclick="adminSavePage()" class="px-4 py-2 rounded-xl accent-bg text-white text-xs font-bold">+ Create Page</button>
+                    </div>
+
+                    <div class="space-y-2">
+                        <div class="font-heading font-bold text-slate-950">Custom Menu Pages</div>
+                        <div id="admin-pages-list" class="space-y-2"></div>
+                    </div>
+                </div>
+
+                <!-- TAB 5: FOOTER & PIN -->
+                <div id="admin-tab-footer" class="admin-panel hidden space-y-4">
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                        <div class="font-heading font-bold text-slate-950">Footer Details</div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Stockyard Address</label>
+                            <input id="admin-footer-address" type="text" oninput="document.getElementById('footer-address').innerHTML='<i class=\'fa-solid fa-location-dot text-orange-400 mr-2\'></i> '+this.value" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Working Hours</label>
+                            <input id="admin-footer-hours" type="text" oninput="document.getElementById('footer-hours').innerHTML='<i class=\'fa-solid fa-clock text-orange-400 mr-2\'></i> '+this.value" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Copyright Line</label>
+                            <input id="admin-footer-copy" type="text" oninput="document.getElementById('footer-copyright').innerText=this.value" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                        <div class="font-heading font-bold text-slate-950">Change Owner Admin PIN</div>
+                        <div class="flex gap-2">
+                            <input id="admin-new-pin" type="password" maxlength="8" placeholder="New 4-digit PIN" class="flex-1 px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                            <button onclick="updateAdminPin()" class="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold">Update PIN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast-box" class="hidden fixed top-20 right-5 z-50 px-4 py-3 rounded-xl bg-slate-900 text-white text-xs font-bold shadow-xl border border-slate-700"></div>
+
+    <!-- APPLICATION & CLOUD SYNC SCRIPT -->
+    <script type="module">
+
+        // =========================================================================
+        // 1. CORE CONFIGURATION & DEFAULT STATE
+        // =========================================================================
+        let SALES_WHATSAPP_NUMBER = "2348124616162"; // Official WhatsApp number (08124616162)
+        let ADMIN_SECRET_PIN = ""; // PIN is verified securely by the PHP server
+        let SHOW_PRICES = false; // WhatsApp-only rate confirmation by default
+        let THEME_ACCENT = "#ea580c";
+        let THEME_HOVER = "#c2410c";
+        let CUSTOM_LOGO_URL = "";
+        let activeCategory = "All";
+        let searchQuery = "";
+        const cart = {};
+
+        // Authentic real-world industrial photographs verified on Wikimedia Commons
+        const REAL_STEEL_PHOTOS = {
+            angles: "https://commons.wikimedia.org/wiki/Special:FilePath/Konstruktionsst%C3%A5l.JPG?width=800",
+            anglesHeavy: "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg?width=800",
+            ipe: "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg?width=800",
+            uchannel: "https://commons.wikimedia.org/wiki/Special:FilePath/Konstruktionsst%C3%A5l.JPG?width=800",
+            hrsheet: "https://commons.wikimedia.org/wiki/Special:FilePath/Rolled_coils_in_Oulu_Jun2009_001.jpg?width=800",
+            hrplate: "https://commons.wikimedia.org/wiki/Special:FilePath/Welding_Steel_Plate.JPG?width=800",
+            pipes: "https://commons.wikimedia.org/wiki/Special:FilePath/Steel_pipe.jpg?width=800",
+            hollow: "https://commons.wikimedia.org/wiki/Special:FilePath/Rezidual_Stress.JPG?width=800",
+            links: "https://commons.wikimedia.org/wiki/Special:FilePath/304_STAINLESS_STEEL_PIPE.png?width=800",
+            tmt: "https://commons.wikimedia.org/wiki/Special:FilePath/A_bunch_of_rebar.jpg?width=800",
+            qrod: "https://commons.wikimedia.org/wiki/Special:FilePath/A_bunch_of_rebar.jpg?width=800",
+            binding: "https://commons.wikimedia.org/wiki/Special:FilePath/Binding_Wire_for_Construction_in_Awka.jpg?width=800",
+            electrodes: "https://commons.wikimedia.org/wiki/Special:FilePath/Welding_Steel_Plate.JPG?width=800",
+            nails: "https://commons.wikimedia.org/wiki/Special:FilePath/Nails_(39624333884).jpg?width=800"
+        };
+
+        let STEEL_PRODUCTS = [
+            {
+                id: "ang-standard",
+                name: "Angle Iron (25x25x2.5 to 50x50x6)",
+                category: "Angles",
+                spec: "All standard sizes: 25x25x2.5, 30x30x2.5, 40x40x2.5, 40x40x4, 50x50x5, 50x50x6 & more",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.angles
+            },
+            {
+                id: "ang-heavy",
+                name: "Heavy Angle Iron (60x60x6, 80x80x6 & All Large Sizes)",
+                category: "Angles",
+                spec: "60x60x6, 80x80x6, 90x90, 100x100, 120x120, 150x150mm & all equal/unequal sizes available",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.anglesHeavy
+            },
+            {
+                id: "ipe-beams",
+                name: "IPE Structural Beams (All Sizes)",
+                category: "Beams & Channels",
+                spec: "IPE 80, IPE 100, IPE 120, IPE 140, IPE 160, IPE 180, IPE 200, IPE 240, IPE 300 & all sizes",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.ipe
+            },
+            {
+                id: "u-channels",
+                name: "U-Channels / UNP Steel Channels (All Sizes)",
+                category: "Beams & Channels",
+                spec: "U-Channel 50mm, 75mm, 100mm, 120mm, 140mm, 160mm, 180mm, 200mm & all sizes available",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.uchannel
+            },
+            {
+                id: "hr-sheets-light",
+                name: "HR Sheets — Light & Medium Gauge (0.4mm – 6mm)",
+                category: "HR Sheets",
+                spec: "0.4mm, 0.5mm, 0.7mm, 0.8mm, 1.0mm, 1.2mm, 1.5mm, 2mm, 3mm, 4mm, 5mm, 6mm (4x8ft & 5x10ft)",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.hrsheet
+            },
+            {
+                id: "hr-sheets-heavy",
+                name: "Heavy HR Plates (8mm up to 60mm Last Size)",
+                category: "HR Sheets",
+                spec: "8mm, 10mm, 12mm, 16mm, 20mm, 25mm, 30mm, 40mm, 50mm up to 60mm heavy plates",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.hrplate
+            },
+            {
+                id: "pipes-black-galv",
+                name: "Black & Galvanized Round Steel Pipes (All Sizes)",
+                category: "Pipes & Links",
+                spec: "Round Black & Galvanized Pipes (1/2\" up to 24\", all wall thicknesses)",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.pipes
+            },
+            {
+                id: "square-hollow-pipes",
+                name: "Square & Rectangular Hollow Pipes (All Sizes)",
+                category: "Pipes & Links",
+                spec: "Square & Rectangular Hollow Sections (20x20mm up to 200x200mm, black & galvanized)",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.hollow
+            },
+            {
+                id: "links-fittings",
+                name: "Pipe Links, Elbows, Sockets & Fittings (All Sizes)",
+                category: "Pipes & Links",
+                spec: "Black & Galvanized Links, 90°/45° Elbows, Sockets, Tees, Unions & Flanges",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.links
+            },
+            {
+                id: "tmt-rods",
+                name: "TMT High-Yield Iron Rods (All Sizes)",
+                category: "Rods & Consumables",
+                spec: "8mm, 10mm, 12mm, 16mm, 20mm, 25mm, 32mm TMT Reinforcement Bars",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.tmt
+            },
+            {
+                id: "q-rod",
+                name: "Q-Rod / Smooth Round Bars (All Sizes)",
+                category: "Rods & Consumables",
+                spec: "Plain round steel bars for fabrication, machining, anchors & structural works",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.qrod
+            },
+            {
+                id: "binding-wire",
+                name: "Annealed Binding Wire (Full Coils)",
+                category: "Rods & Consumables",
+                spec: "Heavy-duty black annealed binding wire rolls for rebar tying & construction",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.binding
+            },
+            {
+                id: "electrodes-nails",
+                name: "Welding Electrodes (6013) & Gauges",
+                category: "Rods & Consumables",
+                spec: "Gauge 10 & Gauge 12 Welding Electrodes (packets/cartons) for structural welding",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.electrodes
+            },
+            {
+                id: "steel-nails",
+                name: "Construction Wire Nails (All Sizes)",
+                category: "Rods & Consumables",
+                spec: "1\", 1.5\", 2\", 2.5\", 3\", 4\", 5\" & 6\" heavy-duty steel wire nails (bags & cartons)",
+                price: 0,
+                image: REAL_STEEL_PHOTOS.nails
+            }
+        ];
+
+        let CUSTOM_PAGES = [];
+
+        // =========================================================================
+        // 2. SERVER STORAGE (PHP + HOSTING FILE SYSTEM; NO FIREBASE REQUIRED)
+        // =========================================================================
+        const API_ENDPOINT = "/api";
+        let adminAuthenticated = false;
+
+        async function apiRequest(action, options = {}) {
+            const response = await fetch(`${API_ENDPOINT}?action=${encodeURIComponent(action)}`, {
+                credentials: "same-origin",
+                ...options
+            });
+            const result = await response.json().catch(() => ({}));
+            if (!response.ok || result.success === false) throw new Error(result.message || "Server request failed.");
+            return result;
+        }
+
+        async function loadPortalFromServer() {
+            try {
+                const result = await apiRequest("load");
+                if (result.state) applyPortalState(result.state);
+            } catch (err) {
+                console.warn("Could not load saved website settings:", err.message);
+                showToast("Could not load saved settings. Check hosting setup.");
+            }
+        }
+
+        async function uploadImageFile(file) {
+            if (!file || !file.type.startsWith("image/")) throw new Error("Please choose a valid image file.");
+            if (file.size > 8 * 1024 * 1024) throw new Error("Image must be 8MB or smaller.");
+            const form = new FormData();
+            form.append("image", file);
+            const result = await apiRequest("upload", { method: "POST", body: form });
+            return result.url;
+        }
+
+        async function uploadDataUrl(dataUrl, filename = "image.jpg") {
+            const blob = await (await fetch(dataUrl)).blob();
+            const file = new File([blob], filename, { type: blob.type || "image/jpeg" });
+            return uploadImageFile(file);
+        }
+
+        function collectCurrentPortalState() {
+            return {
+                whatsapp: SALES_WHATSAPP_NUMBER, showPrices: SHOW_PRICES,
+                themeAccent: THEME_ACCENT, themeHover: THEME_HOVER, logoUrl: CUSTOM_LOGO_URL,
+                brandTitle: document.getElementById("brand-title-text")?.innerText || "Emmanuel Smith Steel Global Concept",
+                heroHeadline: document.getElementById("hero-headline")?.innerText || "",
+                heroSubheadline: document.getElementById("hero-subheadline")?.innerText || "",
+                catalogHeading: document.getElementById("catalog-heading")?.innerText || "",
+                truckHeading: document.getElementById("truck-heading")?.innerText || "",
+                aboutHeading: document.getElementById("about-page-heading")?.innerText || "",
+                aboutIntro: document.getElementById("about-page-intro")?.innerText || "",
+                aboutSteelDesc: document.getElementById("about-page-steel-desc")?.innerText || "",
+                aboutFleetDesc: document.getElementById("about-page-fleet-desc")?.innerText || "",
+                products: STEEL_PRODUCTS, customPages: CUSTOM_PAGES,
+                footerAddress: document.getElementById("footer-address")?.innerText || "",
+                footerHours: document.getElementById("footer-hours")?.innerText || "",
+                footerCopy: document.getElementById("footer-copyright")?.innerText || ""
+            };
+        }
+
+        function applyPortalState(data) {
+            if (!data) return;
+            if (data.whatsapp) SALES_WHATSAPP_NUMBER = data.whatsapp;
+            if (typeof data.showPrices === "boolean") SHOW_PRICES = data.showPrices;
+            if (data.themeAccent) applyThemeColor(data.themeAccent, data.themeHover || data.themeAccent);
+            if (data.logoUrl !== undefined) setCustomLogo(data.logoUrl);
+            if (data.brandTitle) updateBrandTitle(data.brandTitle);
+            const fields = {"hero-headline":"heroHeadline", "hero-subheadline":"heroSubheadline", "catalog-heading":"catalogHeading", "truck-heading":"truckHeading", "about-page-heading":"aboutHeading", "about-page-intro":"aboutIntro", "about-page-steel-desc":"aboutSteelDesc", "about-page-fleet-desc":"aboutFleetDesc", "footer-address":"footerAddress", "footer-hours":"footerHours", "footer-copyright":"footerCopy"};
+            Object.entries(fields).forEach(([id,key]) => { const el=document.getElementById(id); if(el && data[key] !== undefined) el.innerText=data[key]; });
+            if (Array.isArray(data.products)) STEEL_PRODUCTS = data.products;
+            if (Array.isArray(data.customPages)) CUSTOM_PAGES = data.customPages;
+            renderCatalog(); updateCartUI(); renderCustomPagesNav(); renderAdminLists();
+        }
+
+        window.saveAndPublishToCloud = async function () {
+            const button = document.querySelector('button[onclick="saveAndPublishToCloud()"]');
+            if (button) { button.disabled = true; button.innerText = "Saving to website..."; }
+            try {
+                await apiRequest("save", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(collectCurrentPortalState()) });
+                showToast("Saved successfully! Changes are now live for all visitors.");
+            } catch (err) {
+                showToast("Save failed: " + err.message);
+            } finally {
+                if (button) { button.disabled = false; button.innerHTML = '<i class="fa-solid fa-cloud-arrow-up mr-1"></i> Save &amp; Publish to All Buyers'; }
+            }
+        };
+
+        // =========================================================================
+        // 3. CATALOG RENDERING, SEARCH & WHATSAPP ORDER LIST
+        // =========================================================================
+        window.renderCatalog = function () {
+            const grid = document.getElementById("product-grid");
+            if (!grid) return;
+
+            const filtered = STEEL_PRODUCTS.filter(item => {
+                const matchesCat = activeCategory === "All" || item.category === activeCategory;
+                const q = searchQuery.toLowerCase().trim();
+                const matchesSearch = !q ||
+                    item.name.toLowerCase().includes(q) ||
+                    item.spec.toLowerCase().includes(q) ||
+                    item.category.toLowerCase().includes(q);
+                return matchesCat && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full bg-white rounded-2xl border border-slate-200 p-8 text-center space-y-2">
+                        <p class="font-heading font-bold text-slate-900">No matching steel material found</p>
+                        <p class="text-xs text-slate-500">Click "Chat Sales" on WhatsApp to request any custom steel size or grade.</p>
+                    </div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(item => {
+                const qty = cart[item.id] || 0;
+                const priceBadge = (SHOW_PRICES && item.price > 0)
+                    ? `<div class="font-heading font-extrabold text-base text-slate-950">&#8358;${Number(item.price).toLocaleString()}</div>`
+                    : `<div class="text-xs font-bold accent-text"><i class="fa-brands fa-whatsapp text-emerald-600 mr-1"></i> Confirm Rate on WhatsApp</div>`;
+
+                return `
+                <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-2xs hover:shadow-md transition flex flex-col group">
+                    <div class="relative h-44 bg-slate-900 overflow-hidden">
+                        <img src="${item.image}"
+                             onerror="this.src='https://placehold.co/600x360/1e293b/f8fafc?text=${encodeURIComponent(item.name)}'"
+                             alt="${item.name}"
+                             loading="lazy"
+                             class="w-full h-full object-cover opacity-95 group-hover:scale-105 transition duration-500" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-slate-950/85 backdrop-blur-xs text-white text-[10px] font-bold uppercase tracking-wider">
+                            ${item.category}
+                        </span>
+                    </div>
+                    <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
+                        <div>
+                            <h3 class="font-heading font-bold text-sm sm:text-base text-slate-950 leading-snug">${item.name}</h3>
+                            <p class="text-xs text-slate-500 mt-1 leading-relaxed">${item.spec}</p>
+                        </div>
+                        <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                            ${priceBadge}
+                            ${qty === 0
+                                ? `<button onclick="updateCartQty('${item.id}', 1)" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-orange-600 text-white text-xs font-bold transition shrink-0">+ Add</button>`
+                                : `<div class="flex items-center gap-2 bg-slate-100 rounded-xl p-1">
+                                        <button onclick="updateCartQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-white text-slate-900 font-bold shadow-2xs">-</button>
+                                        <span class="text-xs font-extrabold px-1">${qty}</span>
+                                        <button onclick="updateCartQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-slate-900 text-white font-bold">+</button>
+                                   </div>`
+                            }
+                        </div>
+                    </div>
+                </article>`;
+            }).join("");
+        };
+
+        window.filterCategory = function (cat) {
+            activeCategory = cat;
+            document.querySelectorAll(".cat-pill").forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.className = "cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-slate-950 text-white shrink-0 transition";
+                } else {
+                    btn.className = "cat-pill px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:border-slate-400 shrink-0 transition";
+                }
+            });
+            renderCatalog();
+        };
+
+        window.handleCatalogSearch = function (val) {
+            searchQuery = val || "";
+            renderCatalog();
+        };
+
+        window.updateCartQty = function (id, delta) {
+            const next = (cart[id] || 0) + delta;
+            if (next <= 0) {
+                delete cart[id];
+            } else {
+                cart[id] = next;
+            }
+            renderCatalog();
+            updateCartUI();
+        };
+
+        window.clearCart = function () {
+            Object.keys(cart).forEach(k => delete cart[k]);
+            renderCatalog();
+            updateCartUI();
+        };
+
+        function updateCartUI() {
+            const container = document.getElementById("cart-items-container");
+            const countBadge = document.getElementById("nav-cart-count");
+            const summaryEl = document.getElementById("total-items-summary");
+            const estimateEl = document.getElementById("total-estimate");
+            const priceRow = document.getElementById("price-summary-row");
+
+            const ids = Object.keys(cart);
+            let totalUnits = 0;
+            let totalCost = 0;
+
+            if (ids.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-8 px-4 rounded-xl bg-slate-50 border border-dashed border-slate-200">
+                        <i class="fa-solid fa-layer-group text-slate-300 text-2xl mb-2"></i>
+                        <p class="text-xs font-semibold text-slate-600">No steel materials added yet</p>
+                        <p class="text-[11px] text-slate-400 mt-0.5">Click "+ Add" on any item to build your list</p>
+                    </div>`;
+            } else {
+                container.innerHTML = ids.map(id => {
+                    const item = STEEL_PRODUCTS.find(p => p.id === id);
+                    if (!item) return "";
+                    const qty = cart[id];
+                    totalUnits += qty;
+                    totalCost += (Number(item.price) || 0) * qty;
+
+                    return `
+                        <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs">
+                            <div class="min-w-0">
+                                <div class="font-bold text-slate-900 truncate">${item.name}</div>
+                                <div class="text-[11px] text-slate-500">Quantity: ${qty}</div>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button onclick="updateCartQty('${id}', -1)" class="w-6 h-6 rounded bg-white border border-slate-300 font-bold">-</button>
+                                <span class="font-bold w-5 text-center">${qty}</span>
+                                <button onclick="updateCartQty('${id}', 1)" class="w-6 h-6 rounded bg-slate-900 text-white font-bold">+</button>
+                            </div>
+                        </div>`;
+                }).join("");
+            }
+
+            if (countBadge) countBadge.innerText = totalUnits;
+            if (summaryEl) summaryEl.innerText = `${ids.length} Material${ids.length === 1 ? "" : "s"} (${totalUnits} Total Qty)`;
+
+            if (priceRow) priceRow.style.display = (SHOW_PRICES && totalCost > 0) ? "flex" : "none";
+            if (estimateEl) estimateEl.innerText = `\u20A6${totalCost.toLocaleString()}`;
+        }
+
+        window.sendSteelOrderToWhatsApp = function () {
+            const ids = Object.keys(cart);
+            if (ids.length === 0) {
+                showToast("Please add at least 1 steel material first.");
+                return;
+            }
+
+            const company = document.getElementById("quote-company")?.value.trim() || "Prospective Buyer";
+            const location = document.getElementById("quote-location")?.value.trim() || "To be confirmed";
+            const remember = document.getElementById("remember-buyer-check")?.checked;
+
+            if (remember) {
+                window.__savedBuyerProfile = { company, location };
+            }
+
+            const lines = ids.map((id, idx) => {
+                const item = STEEL_PRODUCTS.find(p => p.id === id);
+                const qty = cart[id];
+                return `${idx + 1}. ${item.name} — Qty: ${qty}`;
+            });
+
+            let msg = `*NEW STEEL ORDER INQUIRY — EMMANUEL SMITH STEEL GLOBAL CONCEPT*\n`;
+            msg += `*Buyer:* ${company}\n`;
+            msg += `*Delivery / Pickup:* ${location}\n\n`;
+            msg += `*Selected Materials:*\n${lines.join("\n")}\n\n`;
+            msg += `Please confirm stock availability and today's live rate.`;
+
+            openWhatsAppUrl(msg);
+        };
+
+        // =========================================================================
+        // 4. METAL TRUCK HIRE (FROM -> TO)
+        // =========================================================================
+        window.updateTruckEstimate = function () {
+            const display = document.getElementById("truck-rate-display");
+            if (display) {
+                display.innerHTML = `<i class="fa-brands fa-whatsapp mr-1.5"></i> Confirmed Live via Dispatch on WhatsApp`;
+            }
+        };
+
+        window.submitTruckBooking = function (e) {
+            e.preventDefault();
+            const truckSelect = document.getElementById("truck-size");
+            const truckLabel = truckSelect.options[truckSelect.selectedIndex].text;
+
+            const originSelect = document.getElementById("truck-origin-zone");
+            const originZone = originSelect.options[originSelect.selectedIndex].text;
+            const originAddr = document.getElementById("truck-origin-address").value.trim();
+
+            const destSelect = document.getElementById("truck-dest-zone");
+            const destZone = destSelect.options[destSelect.selectedIndex].text;
+            const destAddr = document.getElementById("truck-dest-address").value.trim();
+
+            const cargo = document.getElementById("truck-cargo").value.trim();
+            const loadDate = document.getElementById("truck-date").value;
+            const clientName = document.getElementById("truck-client").value.trim();
+
+            let msg = `*METAL TRUCK HIRE BOOKING — EMMANUEL SMITH STEEL GLOBAL CONCEPT*\n`;
+            msg += `*Client:* ${clientName}\n`;
+            msg += `*Truck Required:* ${truckLabel}\n`;
+            msg += `*FROM (Pickup):* ${originZone} — ${originAddr}\n`;
+            msg += `*TO (Destination):* ${destZone} — ${destAddr}\n`;
+            msg += `*Metal Cargo:* ${cargo}\n`;
+            msg += `*Loading Date:* ${loadDate}\n\n`;
+            msg += `Please confirm truck availability and dispatch rate for this route.`;
+
+            openWhatsAppUrl(msg);
+        };
+
+        // =========================================================================
+        // 5. WHATSAPP HELPERS, NAVIGATION & ADMIN STUDIO
+        // =========================================================================
+        function formatNigerianWhatsApp(rawNumber) {
+            let digits = String(rawNumber || "2348124616162").replace(/\D/g, "");
+            if (digits.startsWith("0") && digits.length === 11) {
+                digits = "234" + digits.slice(1);
+            }
+            return digits || "2348124616162";
+        }
+
+        function openWhatsAppUrl(message) {
+            const cleanPhone = formatNigerianWhatsApp(SALES_WHATSAPP_NUMBER);
+            const url = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
+            window.open(url, "_blank", "noopener,noreferrer");
+        }
+
+        window.openDirectWhatsApp = function (customText) {
+            const text = customText || "Hello Emmanuel Smith Steel Global Concept, I would like to make an inquiry about steel materials / truck hire.";
+            openWhatsAppUrl(text);
+        };
+
+        window.requestLiveYardVideo = function () {
+            openWhatsAppUrl("Hello Emmanuel Smith Steel Global Concept, please share a quick live video or photos of your current stockyard inventory before I place my order.");
+        };
+
+        window.switchView = function (viewName, customIdx) {
+            document.getElementById("view-home").classList.add("hidden");
+            document.getElementById("view-about").classList.add("hidden");
+            document.getElementById("view-custom-page").classList.add("hidden");
+
+            if (viewName === "about") {
+                document.getElementById("view-about").classList.remove("hidden");
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            } else if (viewName === "custom" && CUSTOM_PAGES[customIdx]) {
+                document.getElementById("custom-page-title").innerText = CUSTOM_PAGES[customIdx].title;
+                document.getElementById("custom-page-body").innerText = CUSTOM_PAGES[customIdx].body;
+                document.getElementById("view-custom-page").classList.remove("hidden");
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            } else {
+                document.getElementById("view-home").classList.remove("hidden");
+            }
+        };
+
+        // Admin Modal & Drawer Controls
+        window.openAdminLoginModal = function () {
+            document.getElementById("admin-pin-error").classList.add("hidden");
+            document.getElementById("admin-pin-input").value = "";
+            document.getElementById("admin-login-modal").classList.remove("hidden");
+        };
+
+        window.closeAdminLoginModal = function () {
+            document.getElementById("admin-login-modal").classList.add("hidden");
+        };
+
+        window.verifyAdminPin = async function () {
+            const entered = document.getElementById("admin-pin-input").value.trim();
+            const error = document.getElementById("admin-pin-error");
+            try {
+                await apiRequest("login", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pin: entered }) });
+                adminAuthenticated = true; closeAdminLoginModal(); openAdminStudio();
+            } catch (err) { error.innerText = err.message || "Incorrect PIN. Please try again."; error.classList.remove("hidden"); }
+        };
+
+        function openAdminStudio() {
+            document.getElementById("admin-whatsapp-input").value = SALES_WHATSAPP_NUMBER;
+            document.getElementById("admin-brand-name").value = document.getElementById("brand-title-text").innerText;
+            document.getElementById("admin-footer-address").value = document.getElementById("footer-address").innerText.trim();
+            document.getElementById("admin-footer-hours").value = document.getElementById("footer-hours").innerText.trim();
+            document.getElementById("admin-footer-copy").value = document.getElementById("footer-copyright").innerText;
+
+            // Populate built-in page editors
+            document.getElementById("edit-home-headline").value = document.getElementById("hero-headline")?.innerText || "";
+            document.getElementById("edit-home-subheadline").value = document.getElementById("hero-subheadline")?.innerText || "";
+            document.getElementById("edit-catalog-heading").value = document.getElementById("catalog-heading")?.innerText || "";
+            document.getElementById("edit-truck-heading").value = document.getElementById("truck-heading")?.innerText || "";
+
+            document.getElementById("edit-about-heading").value = document.getElementById("about-page-heading")?.innerText || "";
+            document.getElementById("edit-about-intro").value = document.getElementById("about-page-intro")?.innerText || "";
+            document.getElementById("edit-about-steel").value = document.getElementById("about-page-steel-desc")?.innerText || "";
+            document.getElementById("edit-about-fleet").value = document.getElementById("about-page-fleet-desc")?.innerText || "";
+
+            renderAdminLists();
+            document.getElementById("admin-studio-drawer").classList.remove("hidden");
+        }
+
+        window.closeAdminStudio = function () {
+            document.getElementById("admin-studio-drawer").classList.add("hidden");
+        };
+
+        window.switchAdminTab = function (tabName) {
+            document.querySelectorAll(".admin-panel").forEach(p => p.classList.add("hidden"));
+            document.getElementById(`admin-tab-${tabName}`)?.classList.remove("hidden");
+            document.querySelectorAll(".admin-tab").forEach(btn => {
+                if (btn.dataset.atab === tabName) {
+                    btn.className = "admin-tab px-4 py-3 border-b-2 border-orange-600 text-orange-600 shrink-0";
+                } else {
+                    btn.className = "admin-tab px-4 py-3 border-b-2 border-transparent text-slate-600 shrink-0";
+                }
+            });
+        };
+
+        window.loadBuiltInPageForEdit = function (pageKey) {
+            document.getElementById("builtin-home-fields").classList.toggle("hidden", pageKey !== "home");
+            document.getElementById("builtin-about-fields").classList.toggle("hidden", pageKey !== "about");
+        };
+
+        window.saveBuiltInPageEdits = function (pageKey) {
+            if (pageKey === "home") {
+                document.getElementById("hero-headline").innerText = document.getElementById("edit-home-headline").value.trim();
+                document.getElementById("hero-subheadline").innerText = document.getElementById("edit-home-subheadline").value.trim();
+                document.getElementById("catalog-heading").innerText = document.getElementById("edit-catalog-heading").value.trim();
+                document.getElementById("truck-heading").innerText = document.getElementById("edit-truck-heading").value.trim();
+                showToast("Home Page updated! Click Save & Publish to sync.");
+            } else if (pageKey === "about") {
+                document.getElementById("about-page-heading").innerText = document.getElementById("edit-about-heading").value.trim();
+                document.getElementById("about-page-intro").innerText = document.getElementById("edit-about-intro").value.trim();
+                document.getElementById("about-page-steel-desc").innerText = document.getElementById("edit-about-steel").value.trim();
+                document.getElementById("about-page-fleet-desc").innerText = document.getElementById("edit-about-fleet").value.trim();
+                showToast("About & Fleet Page updated! Click Save & Publish.");
+            }
+        };
+
+        window.adminSavePage = function () {
+            const title = document.getElementById("new-page-title").value.trim();
+            const body = document.getElementById("new-page-body").value.trim();
+            const editIdx = parseInt(document.getElementById("editing-page-index").value, 10);
+
+            if (!title || !body) {
+                showToast("Enter both a page title and page content.");
+                return;
+            }
+
+            if (editIdx >= 0 && CUSTOM_PAGES[editIdx]) {
+                CUSTOM_PAGES[editIdx] = { title, body };
+                showToast("Page updated! Click Save & Publish.");
+            } else {
+                CUSTOM_PAGES.push({ title, body });
+                showToast("Page created! Click Save & Publish.");
+            }
+
+            cancelEditCustomPage();
+            renderCustomPagesNav();
+            renderAdminLists();
+        };
+
+        window.adminEditPage = function (idx) {
+            const page = CUSTOM_PAGES[idx];
+            if (!page) return;
+            document.getElementById("editing-page-index").value = idx;
+            document.getElementById("new-page-title").value = page.title;
+            document.getElementById("new-page-body").value = page.body;
+            document.getElementById("custom-page-form-heading").innerText = `Editing Page: ${page.title}`;
+            document.getElementById("save-custom-page-btn").innerText = "Save Page Changes";
+            document.getElementById("cancel-edit-page-btn").classList.remove("hidden");
+        };
+
+        window.cancelEditCustomPage = function () {
+            document.getElementById("editing-page-index").value = "-1";
+            document.getElementById("new-page-title").value = "";
+            document.getElementById("new-page-body").value = "";
+            document.getElementById("custom-page-form-heading").innerText = "Create New Menu Page";
+            document.getElementById("save-custom-page-btn").innerText = "+ Create Page";
+            document.getElementById("cancel-edit-page-btn").classList.add("hidden");
+        };
+
+        window.adminDeletePage = function (idx) {
+            if (parseInt(document.getElementById("editing-page-index").value, 10) === idx) {
+                cancelEditCustomPage();
+            }
+            CUSTOM_PAGES.splice(idx, 1);
+            renderCustomPagesNav();
+            renderAdminLists();
+            showToast("Page deleted.");
+        };
+
+        function renderCustomPagesNav() {
+            const nav = document.getElementById("custom-nav-links");
+            if (!nav) return;
+            nav.innerHTML = CUSTOM_PAGES.map((p, idx) =>
+                `<button onclick="switchView('custom', ${idx})" class="hover:text-orange-600 transition">${p.title}</button>`
+            ).join("");
+        }
+
+        function renderAdminLists() {
+            const prodList = document.getElementById("admin-product-list");
+            if (prodList) {
+                prodList.innerHTML = STEEL_PRODUCTS.map((p, idx) => `
+                    <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-white border border-slate-200 text-xs">
+                        <div class="min-w-0">
+                            <div class="font-bold text-slate-900 truncate">${p.name}</div>
+                            <div class="text-[11px] text-slate-500 truncate">${p.category} &bull; ${p.spec}</div>
+                        </div>
+                        <button onclick="adminDeleteProduct(${idx})" class="px-2.5 py-1 rounded-lg bg-red-50 text-red-600 font-bold shrink-0">Remove</button>
+                    </div>
+                `).join("");
+            }
+
+            const pagesList = document.getElementById("admin-pages-list");
+            if (pagesList) {
+                pagesList.innerHTML = CUSTOM_PAGES.length === 0
+                    ? `<div class="text-xs text-slate-500 p-3 rounded-xl bg-white border border-slate-200">No custom pages created yet. Use the form above to add one.</div>`
+                    : CUSTOM_PAGES.map((p, idx) => `
+                        <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-white border border-slate-200 text-xs">
+                            <span class="font-bold text-slate-900 truncate">${p.title}</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button onclick="switchView('custom', ${idx}); closeAdminStudio();" class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-bold">View</button>
+                                <button onclick="adminEditPage(${idx})" class="px-2.5 py-1 rounded-lg bg-orange-50 text-orange-700 font-bold">Edit</button>
+                                <button onclick="adminDeletePage(${idx})" class="px-2.5 py-1 rounded-lg bg-red-50 text-red-600 font-bold">Delete</button>
+                            </div>
+                        </div>
+                    `).join("");
+            }
+
+            const imgList = document.getElementById("admin-product-images-list");
+            if (imgList) {
+                imgList.innerHTML = STEEL_PRODUCTS.map((p, idx) => `
+                    <div class="p-3 rounded-xl bg-white border border-slate-200 space-y-2 text-xs">
+                        <div class="flex items-center gap-2.5">
+                            <img src="${p.image}" onerror="this.src='https://placehold.co/100x100/1e293b/f8fafc?text=Steel'" class="w-11 h-11 rounded-lg object-cover bg-slate-900 shrink-0" />
+                            <div class="font-bold text-slate-900 truncate">${p.name}</div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <input type="text" value="${p.image.startsWith('data:') ? '' : p.image}" placeholder="Paste image URL..." onchange="updateProductImage(${idx}, this.value)" class="px-2.5 py-1.5 rounded-lg border border-slate-300 text-[11px]" />
+                            <input type="file" accept="image/*" onchange="handleProductImageUpload(${idx}, event)" class="text-[11px]" />
+                        </div>
+                    </div>
+                `).join("");
+            }
+        }
+
+        window.togglePriceVisibility = function () {
+            SHOW_PRICES = !SHOW_PRICES;
+            const btn = document.getElementById("admin-price-toggle-btn");
+            btn.innerText = SHOW_PRICES ? "Mode: Guide Prices Visible" : "Mode: WhatsApp-Only Rates (Prices Hidden)";
+            renderCatalog();
+            updateCartUI();
+        };
+
+        window.adminAddProduct = function () {
+            const name = document.getElementById("new-item-name").value.trim();
+            const cat = document.getElementById("new-item-cat").value;
+            const spec = document.getElementById("new-item-spec").value.trim() || "All sizes available — confirm rate on WhatsApp";
+            if (!name) {
+                showToast("Enter a material name first.");
+                return;
+            }
+            STEEL_PRODUCTS.unshift({
+                id: "item-" + Date.now(),
+                name,
+                category: cat,
+                spec,
+                price: 0,
+                image: "https://images.unsplash.com/photo-1518709766631-a6a7f45921c3?auto=format&fit=crop&w=600&q=80"
+            });
+            document.getElementById("new-item-name").value = "";
+            document.getElementById("new-item-spec").value = "";
+            renderCatalog();
+            renderAdminLists();
+            showToast("Material added! Click Save & Publish.");
+        };
+
+        window.adminDeleteProduct = function (idx) {
+            STEEL_PRODUCTS.splice(idx, 1);
+            renderCatalog();
+            renderAdminLists();
+        };
+
+        window.applyThemeColor = function (accent, hover) {
+            THEME_ACCENT = accent;
+            THEME_HOVER = hover;
+            document.documentElement.style.setProperty("--accent-color", accent);
+            document.documentElement.style.setProperty("--accent-hover", hover);
+        };
+
+        window.updateBrandTitle = function (val) {
+            if (!val) return;
+            document.getElementById("brand-title-text").innerText = val;
+            document.getElementById("footer-brand-title").innerText = val;
+        };
+
+        window.setCustomLogo = function (url) {
+            CUSTOM_LOGO_URL = url || "";
+            const img = document.getElementById("brand-logo-img");
+            const initials = document.getElementById("brand-logo-initials");
+            if (CUSTOM_LOGO_URL) {
+                img.src = CUSTOM_LOGO_URL;
+                img.classList.remove("hidden");
+                initials.classList.add("hidden");
+            } else {
+                img.classList.add("hidden");
+                initials.classList.remove("hidden");
+            }
+        };
+
+        window.handleLogoFileUpload = async function (e) {
+            const file = e.target.files?.[0]; if (!file) return;
+            try { const url = await uploadImageFile(file); setCustomLogo(url); showToast("Logo uploaded to website hosting. Click Save & Publish."); }
+            catch (err) { showToast(err.message); }
+        };
+
+        window.updateBannerImage = function (imgId, url) {
+            const el = document.getElementById(imgId);
+            if (el && url) el.src = url;
+        };
+
+        window.updateProductImage = function (idx, url) {
+            if (!STEEL_PRODUCTS[idx] || !url) return;
+            STEEL_PRODUCTS[idx].image = url;
+            renderCatalog();
+            renderAdminLists();
+            showToast("Material photo updated!");
+        };
+
+        window.handleProductImageUpload = async function (idx, e) {
+            const file = e.target.files?.[0]; if (!file) return;
+            try { const url = await uploadImageFile(file); updateProductImage(idx, url); showToast("Photo uploaded to website hosting. Click Save & Publish."); }
+            catch (err) { showToast(err.message); }
+        };
+
+        // Automatically slices either the 13-item showcase mockup (edited-image.png) or 4x3 grid into individual product photos
+        window.importTwelveGridMockup = function (e) {
+            const file = e.target.files?.[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = () => {
+                const img = new Image();
+                img.onload = () => {
+                    const canvas = document.createElement("canvas");
+                    const ctx = canvas.getContext("2d");
+
+                    function cropAndAssign(sx, sy, sw, sh, targetIds) {
+                        canvas.width = 560;
+                        canvas.height = 340;
+                        ctx.drawImage(img, sx, sy, sw, sh, 0, 0, canvas.width, canvas.height);
+                        const croppedDataUrl = canvas.toDataURL("image/jpeg", 0.82);
+                        targetIds.forEach(async targetId => {
+                            const prod = STEEL_PRODUCTS.find(p => p.id === targetId);
+                            if (prod) {
+                                try { prod.image = await uploadDataUrl(croppedDataUrl, targetId + ".jpg"); renderCatalog(); renderAdminLists(); }
+                                catch (err) { showToast("Photo upload failed: " + err.message); }
+                            }
+                        });
+                    }
+
+                    // Row 1 (4 cards: Angles, IPE, U-Channel, HR Sheets 0.4-6mm)
+                    const row1Top = img.height * 0.165;
+                    const row1H = img.height * 0.18;
+                    const col4W = img.width / 4;
+
+                    const row1Map = [
+                        { col: 0, ids: ["ang-standard", "ang-heavy"] },
+                        { col: 1, ids: ["ipe-beams"] },
+                        { col: 2, ids: ["u-channels"] },
+                        { col: 3, ids: ["hr-sheets-light"] }
+                    ];
+                    row1Map.forEach(t => {
+                        cropAndAssign(t.col * col4W + col4W * 0.04, row1Top, col4W * 0.92, row1H, t.ids);
+                    });
+
+                    // Row 2 (4 cards: Heavy HR Plates 8-60mm, Round Pipes, Square Pipes, TMT Rods)
+                    const row2Top = img.height * 0.42;
+                    const row2H = img.height * 0.21;
+                    const row2Map = [
+                        { col: 0, ids: ["hr-sheets-heavy"] },
+                        { col: 1, ids: ["pipes-black-galv"] },
+                        { col: 2, ids: ["square-hollow-pipes"] },
+                        { col: 3, ids: ["tmt-rods"] }
+                    ];
+                    row2Map.forEach(t => {
+                        cropAndAssign(t.col * col4W + col4W * 0.04, row2Top, col4W * 0.92, row2H, t.ids);
+                    });
+
+                    // Row 3 (5 cards: Q-Rods, Binding Wire, Welding Electrodes, Nails, Pipe Links/Elbows)
+                    const row3Top = img.height * 0.725;
+                    const row3H = img.height * 0.125;
+                    const col5W = img.width / 5;
+                    const row3Map = [
+                        { col: 0, ids: ["q-rod"] },
+                        { col: 1, ids: ["binding-wire"] },
+                        { col: 2, ids: ["electrodes-nails"] },
+                        { col: 3, ids: ["steel-nails"] },
+                        { col: 4, ids: ["links-fittings"] }
+                    ];
+                    row3Map.forEach(t => {
+                        cropAndAssign(t.col * col5W + col5W * 0.05, row3Top, col5W * 0.90, row3H, t.ids);
+                    });
+
+                    renderCatalog();
+                    renderAdminLists();
+                    showToast("All 13 showcase photos cropped & applied! Click Save & Publish.");
+                };
+                img.src = reader.result;
+            };
+            reader.readAsDataURL(file);
+        };
+
+        window.updateAdminPin = async function () {
+            const nextPin = document.getElementById("admin-new-pin").value.trim();
+            if (nextPin.length < 4) {
+                showToast("PIN must be at least 4 characters.");
+                return;
+            }
+            try {
+                await apiRequest("change-pin", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pin: nextPin }) });
+                document.getElementById("admin-new-pin").value = "";
+                showToast("Admin PIN updated securely on the server.");
+            } catch (err) { showToast("PIN update failed: " + err.message); }
+        };
+
+        document.getElementById("admin-whatsapp-input")?.addEventListener("input", (e) => {
+            SALES_WHATSAPP_NUMBER = e.target.value.trim();
+        });
+
+        function showToast(msg) {
+            const box = document.getElementById("toast-box");
+            if (!box) return;
+            box.innerText = msg;
+            box.classList.remove("hidden");
+            clearTimeout(window.__toastTimer);
+            window.__toastTimer = setTimeout(() => box.classList.add("hidden"), 3500);
+        }
+
+        // =========================================================================
+        // 6. INITIALIZATION ON LOAD
+        // =========================================================================
+        window.addEventListener("DOMContentLoaded", () => {
+            renderCatalog();
+            updateCartUI();
+            updateTruckEstimate();
+            loadPortalFromServer();
+
+            // Open admin login modal if visited via #admin
+            if (window.location.hash === "#admin") {
+                openAdminLoginModal();
+            }
+        });
+    </script>
+</body>
+</html>
